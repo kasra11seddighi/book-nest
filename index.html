@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>کتابخانه چوب کاج 📚</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body onload="fetchBooksFromLocalStorage()">
+    <header class="header">
+      <h1>📖کتابخانه  </h1>
+      <button class="open-modal">➕ افزودن کتاب</button>
+    </header>
+
+    <main>
+      <div class="table-wrapper">
+        <table class="book-table">
+          <thead>
+            <tr>
+              <th>عنوان</th>
+              <th>نویسنده</th>
+              <th>سال انتشار</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="counter">تعداد کتاب‌ها: <span class="books-count">0</span></p>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal-screen hidden">
+      <div class="modal">
+        <div class="modal-header">
+          <h2>📚 افزودن کتاب جدید</h2>
+          <span class="X">✖</span>
+        </div>
+        <div class="modal-body">
+          <input type="text" placeholder="عنوان کتاب" class="title-input" />
+          <input type="text" placeholder="نویسنده" class="author-input" />
+          <input type="number" placeholder="سال انتشار" class="release-input" />
+        </div>
+        <div class="modal-footer">
+          <button class="close">بستن</button>
+          <button class="continue">افزودن</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app2.js"></script>
+  </body>
+</html>
